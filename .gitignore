@@ -1,0 +1,15 @@
+node_modules
+.output
+.tanstack
+.nitro
+dist
+.env
+*.effect-analysis.md
+playwright/.auth
+test-results
+playwright-report
+.repro
+
+# Local tool state
+.claude/
+.impeccable/

@@ -1,0 +1,17 @@
+{
+  "acme": {
+    "bulk-payments": true,
+    "fx-transfers": true,
+    "new-dashboard": false
+  },
+  "globex": {
+    "bulk-payments": false,
+    "fx-transfers": true,
+    "new-dashboard": true
+  },
+  "initech": {
+    "bulk-payments": false,
+    "fx-transfers": false,
+    "new-dashboard": false
+  }
+}
