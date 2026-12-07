@@ -133,7 +133,7 @@ The server keeps flags in memory and every test shares it, so the specs that cha
 and [@shadcn/lint](https://github.com/shadcn-ui/lint), which keeps the pages on the components' variants and the
 theme in `src/styles.css`), `pnpm typecheck`.
 
-## Limits
+## Good to know
 
 - Sign-in has no password: pick a client or admin. The demo is about what happens after sign-in.
 - autovisualizer loads from jsDelivr, pinned to 0.10.0.
